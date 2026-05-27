@@ -1,4 +1,4 @@
-# docker-test
+# ruckett
 
 A minimal "container from scratch" built with plain Bash and Linux primitives — no Docker engine required.
 `bash/setup.sh` pulls an Alpine rootfs with `crane` and spawns a new set of namespaces via `unshare` (mount, PID, IPC, cgroup, UTS, net, time).
